@@ -1,0 +1,10 @@
+# Exclude planning and AI workspace configurations
+plan/
+.agents/
+
+# Python caching
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
